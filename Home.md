@@ -1,6 +1,6 @@
 # Welcome to the NTI-310-DjangoTeam wiki!
 
-![](https://impythonist.files.wordpress.com/2015/01/hsrry.png)
+![](https://i0.wp.com/edlibre.com/new/wp-content/uploads/2016/02/djangopony.jpg)
 
 **Django**
 
@@ -14,3 +14,5 @@ Django takes security seriously and helps developers avoid many common security 
 
 Exceedingly scalable.
 Some of the busiest sites on the Web leverage Django’s ability to quickly and flexibly scale.
+
+![](https://impythonist.files.wordpress.com/2015/01/hsrry.png)
