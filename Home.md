@@ -16,3 +16,5 @@ Exceedingly scalable.
 Some of the busiest sites on the Web leverage Django’s ability to quickly and flexibly scale.
 
 ![](https://impythonist.files.wordpress.com/2015/01/hsrry.png)
+
+Link to the Django Project Website: https://www.djangoproject.com/
